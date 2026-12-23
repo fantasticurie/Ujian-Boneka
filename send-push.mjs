@@ -3,7 +3,7 @@ import { getFirestore, FieldValue, FieldPath } from 'firebase-admin/firestore';
 import webpush from 'web-push';
 
 // GANTI dengan Public Key yang sama seperti di push.js
-const VAPID_PUBLIC_KEY = 'TEMPEL_PUBLIC_KEY_DI_SINI';
+const VAPID_PUBLIC_KEY = 'BCyl4OM0r0YtV0Deb7sdg9WGF4UyU1bvT-c10b71HKS_rPIQpY2YJdxNYgrqtlq4SCCpknJm4x9HFbszPziV-Wc';
 
 initializeApp({ credential: cert(JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)) });
 webpush.setVapidDetails('https://github.com', VAPID_PUBLIC_KEY, process.env.VAPID_PRIVATE_KEY.trim());
