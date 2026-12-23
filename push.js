@@ -1,7 +1,7 @@
 // Menghubungkan planner ke notifikasi server (tidak mengubah tampilan)
 (() => {
   // GANTI dengan Public Key dari Firebase (Web Push certificates)
-  const VAPID_PUBLIC_KEY = 'TEMPEL_PUBLIC_KEY_DI_SINI';
+  const VAPID_PUBLIC_KEY = 'BCyl4OM0r0YtV0Deb7sdg9WGF4UyU1bvT-c10b71HKS_rPIQpY2YJdxNYgrqtlq4SCCpknJm4x9HFbszPziV-Wc';
 
   let timer = null;
   let sudahInfo = false;
